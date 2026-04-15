@@ -7,6 +7,7 @@
 AI is revolutionizing how we write, review, debug, and understand code. This list covers the best tools from IDE integrations to autonomous agents, code completion engines to testing frameworks.
 
 ## Contents
+- [Asynkor](https://github.com/asynkor/asynkor) - Coordination layer for AI agent teams. File leasing, shared memory, cross-machine sync. One MCP server for Claude Code, Cursor, Windsurf.
 
 - [AI Coding Assistants](#ai-coding-assistants)
 - [IDE Extensions & Plugins](#ide-extensions--plugins)
