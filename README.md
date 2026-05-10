@@ -272,6 +272,7 @@ AI is revolutionizing how we write, review, debug, and understand code. This lis
 
 ### Code Analysis Tools
 
+- **[agenttrace](https://github.com/luoyuctl/agenttrace)** - Local TUI and reports for inspecting AI coding-agent sessions, costs, tool calls, and run history.
 - **[promptr](https://github.com/ferrislucas/promptr)** - CLI tool for operating on codebases using GPT.
 - **[code-collator](https://github.com/jayshenk/code-collator)** - Creates markdown files describing entire codebases for LLMs.
 - **[batchai](https://github.com/TechElevateCode/batchai)** - Batch processing of project codes with AI.
