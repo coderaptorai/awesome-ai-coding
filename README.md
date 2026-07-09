@@ -94,6 +94,7 @@ AI is revolutionizing how we write, review, debug, and understand code. This lis
 - **[Devin by Cognition AI](https://www.cognition-labs.com/devin)** - First AI software engineer. Plans and executes complex engineering tasks autonomously.
 - **[GPT-Engineer](https://github.com/gpt-engineer-org/gpt-engineer)** - Specify what you want to build, AI asks clarifying questions, then builds it.
 - **[Aider](https://github.com/paul-gauthier/aider)** - AI pair programming in your terminal. Works with local git repositories.
+- **[AgentBox](https://github.com/madarco/agentbox)** - Run multiple coding agents (Claude Code, Codex, OpenCode) in parallel, each in its own sandboxed VM (local Docker, self-hosted, or cloud). Sub-second checkpoints; git credentials kept on the host.
 - **[SWE-agent](https://github.com/princeton-nlp/SWE-agent)** - Autonomous agent that solves GitHub issues end-to-end.
 - **[OpenHands](https://github.com/All-Hands-AI/OpenHands)** - Platform for software development agents powered by AI.
 - **[AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** - Autonomous AI agent that chains GPT-4 calls to accomplish goals.
